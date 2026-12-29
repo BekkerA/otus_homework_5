@@ -4,5 +4,3 @@
 docker build -t otus_homework_5 .
 docker run -d -p 8000:8000 --name my-fastapi-app otus_homework_5
 проверка работы через вызов http://localhost:8000/ping/ ожидаемый результат {"message":"pong"}
-
-
