@@ -1,5 +1,4 @@
-# otus_homework_5
-Домашнее задание 5 OTUS "Docker контейнер c веб-приложением"
+# Домашнее задание 5 OTUS "Docker контейнер c веб-приложением"
 
 Запуск контейнера:
 docker build -t otus_homework_5 .
